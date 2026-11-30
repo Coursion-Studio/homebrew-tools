@@ -1,6 +1,6 @@
 cask "cue" do
-  version "0.5.0"
-  sha256 "0edb89898b36696550c48e1e2a56b6a49c6a3478b062914d458678234081d103"
+  version "0.5.1"
+  sha256 "0f80693ef77e409771ad0bd0c585e8c244040ab874830f3188b979f5853b3097"
 
   url "https://github.com/Coursion-Studio/cue/releases/download/v#{version}/Cue-#{version}.dmg",
       verified: "github.com/Coursion-Studio/cue/"
